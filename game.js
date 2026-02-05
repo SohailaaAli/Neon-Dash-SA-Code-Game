@@ -6,11 +6,11 @@ let maxRect = 20;
 let maxCircle = 10;
 var playerImg = new Image();
 
-playerImg.src = "player.png";
+playerImg.src = "images/player.png";
 let eatImg = new Image();
-eatImg.src = "eat.png";
+eatImg.src = "images/eat.png";
 let obsImg = new Image();
-obsImg.src = "bomb.png";
+obsImg.src = "images/bomb.png";
 //player
 let player = { x: 2, y: 2, w: 40, h: 40, isAlive: true };
 function drawPlayer() {
