@@ -1,0 +1,96 @@
+body {
+    background-color: #1a1a2e; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#RectScore {
+    background-color: rgba(22, 33, 62, 0.8); 
+    color: #48abe0; 
+    font-size: 1.5rem;
+    font-weight: bold;
+    border: 2px solid #48abe0;
+    border-radius: 50px; 
+    padding: 10px 40px;
+    box-shadow: 0 0 15px rgba(72, 171, 224, 0.5);
+    text-shadow: 0 0 5px rgba(72, 171, 224, 0.8);
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+}
+#RectCanvas {
+    background-color: #16213e;
+    background-image: 
+        linear-gradient(rgba(72, 171, 224, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(72, 171, 224, 0.1) 1px, transparent 1px);
+    background-size: 40px 40px; 
+    
+    border: 4px solid #48abe0;
+    border-radius: 15px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.7);
+}
+
+.game-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(22, 33, 62, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    border: 3px solid #48abe0;
+    text-align: center;
+    color: white;
+    font-family: sans-serif;
+    display: none; 
+    z-index: 10;
+}
+.btn-reset {
+    background: #48abe0;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+
+#startScreen {
+    position: absolute;
+    width: 600px; /* نفس عرض الكانفاس */
+    height: 400px; /* نفس طول الكانفاس */
+    background: rgba(10, 25, 47, 0.9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #48abe0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    z-index: 10;
+}
+
+#startScreen h1 {
+    font-size: 50px;
+    text-shadow: 0 0 20px #48abe0; 
+    margin-bottom: 10px;
+}
+
+#startScreen button {
+    padding: 10px 30px;
+    font-size: 20px;
+    background: transparent;
+    border: 2px solid #48abe0;
+    color: #48abe0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#startScreen button:hover {
+    background: #48abe0;
+    color: #0a192f;
+    box-shadow: 0 0 20px #48abe0;
+}

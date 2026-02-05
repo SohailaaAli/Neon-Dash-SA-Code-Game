@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Dash | SA Code Game</title>
+    <link rel="icon" type="image/png" href="player.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="startScreen">
+    <h1>NEON DASH</h1>
+    <p>Collect all 20 Rects to win!</p>
+    <p>Avoid the Red Bombs 💀</p>
+    <button onclick="startGame()">START GAME</button>
+</div>
+        <div id="RectScore">Score<span></span></div>
+<canvas id="RectCanvas" width="800" height="500"></canvas>
+<div id="statusOverlay" class="game-overlay">
+    <h1 id="statusText"></h1>
+    <button class="btn-reset" onclick="location.reload()">Play Again</button>
+</div>
+    <script src="game.js"></script>
+</body>
+</html>
